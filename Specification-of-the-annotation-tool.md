@@ -1,6 +1,27 @@
-## Let's note down the ideas about the specifications of the annotation tool.  
+I've tried to annotate the translation techniques in the French translation. The corpus comes from [here](https://fr.wikisource.org/wiki/Les_Aventures_de_Huck_Finn/Texte_entier), which was published in 1886. There are 34 chapters inside (the English version has 43 chapters). As Ronald said, it's very hard to work on this version, since it's a rewriting/recreation instead of a translation. I've seen that the German translation also has 34 chapters, perhaps it's the same case? 
 
-I've tried to annotate the translation techniques in the French translation. The corpus comes from [here](https://fr.wikisource.org/wiki/Les_Aventures_de_Huck_Finn/Texte_entier), which was published in 1886. There are 34 chapters inside (the English version has 43 chapters). And as Ronald said, it's very hard to work on this version, since it's a rewriting/recreation instead of a translation. I've seen that the German translation also has 34 chapters, perhaps it's the same case? 
+I used Yawat to work on the first French chapter. You can check the readOnly and handsOn versions on this [website](https://pakin.limsi.fr/cgi-bin/cgi/yawat.cgi), **the login and password are both "huck"**. 
+In readOnly version, you can only see the alignments that I did. 
+In handsOn version, you can right click on aligned spans, and see the labels in the pop-up menu. You can also try to do your own annotation. 
+
+As the French version has many rewritings, Yawat is not a suited tool, since it's designed for conducting word alignment. This could happen for other languages. To simplify the annotation work, I suggest the following list of specifications, which we can regularly update: 
+
+* each annotator has an account. The system stores different annotations of the same (sub-)corpus.
+
+* annotator can select a span of text (instead of doing word-for-word alignment), then give a label. The selection and alignment should be easy, because some aligned spans could be long.  
+
+* it's possible to conduct discontinuous alignment.  
+
+* the label should be visible when the mouse is hovered on a chosen span of text.  
+
+* the saved format of sentence/phrase alignments is important to consider, which should be easy for automatic processing to constitute a machine learning dataset. 
+
+* Yawat only works on specific versions of Firefox. The new tool should not have this constraint. 
+
+* annotators could have the need to modify certain tokenization when they annotate, it's important to handle this.   
+
+
+ 
 
 
 
