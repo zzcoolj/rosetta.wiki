@@ -6,7 +6,7 @@ In handsOn version, you can right click on aligned spans, and see the labels in 
 
 The French version has many rewritings, and this could also happen for other languages. Yawat is not a suited tool anymore, since it's designed for conducting word alignment. To simplify the annotation work, I suggest the following list of specifications, which we can regularly update: 
 
-* each annotator has an account. The system stores different annotations of the same (sub-)corpus.
+* each annotator has an account to save their annotations. 
 
 * annotator can select a span of text (instead of doing word-for-word alignment), then give a label. The selection and alignment should be easy, because some aligned spans could be long.  
 
