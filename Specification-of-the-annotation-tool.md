@@ -4,7 +4,7 @@ I used Yawat to work on the first French chapter. You can check the readOnly and
 In readOnly version, you can only see the alignments that I did. 
 In handsOn version, you can right click on aligned spans, and see the labels in the pop-up menu. You can also try to do your own annotation. 
 
-As the French version has many rewritings, Yawat is not a suited tool, since it's designed for conducting word alignment. This could happen for other languages. To simplify the annotation work, I suggest the following list of specifications, which we can regularly update: 
+The French version has many rewritings, and this could also happen for other languages. Yawat is not a suited tool anymore, since it's designed for conducting word alignment. To simplify the annotation work, I suggest the following list of specifications, which we can regularly update: 
 
 * each annotator has an account. The system stores different annotations of the same (sub-)corpus.
 
