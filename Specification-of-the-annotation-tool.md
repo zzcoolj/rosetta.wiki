@@ -2,7 +2,7 @@ I've tried to annotate the translation techniques in the French translation. The
 
 I used Yawat to work on the first French chapter. You can check the readOnly and handsOn versions on this [website](https://pakin.limsi.fr/cgi-bin/cgi/yawat.cgi), **the login and password are both "huck"**. 
 In readOnly version, you can only see the alignments that I did. 
-In handsOn version, you can right click on aligned spans, and see the labels in the pop-up menu. You can also try to do your own annotation. 
+In handsOn version, you'll need **Firefox** (version 67 or before). You can right click on aligned spans to see the labels in the pop-up menu. You can also try to do your own annotation. 
 
 The French version has many rewritings, and this could also happen for other languages. Yawat is not a suited tool anymore, since it's designed for conducting word alignment. To simplify the annotation work, I suggest the following list of specifications, which we can regularly update: 
 
