@@ -18,7 +18,8 @@ The French version has many rewritings, and this could also happen for other lan
 
 * Yawat only works on specific versions of Firefox. The new tool should not have this constraint. 
 
-* annotators could have the need to modify certain tokenizations when they annotate, so it's important to handle this.   
+* annotators could have the need to modify certain tokenizations when they annotate, and this will have an impact on the alignment indices. It's important to handle this. 
+
 
 
  
