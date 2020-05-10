@@ -10,6 +10,8 @@ The French version has many rewritings, and this could also happen for other lan
 
 * each annotator has an account to save their annotations. 
 
+* should we allow annotators to view other annotators' annotation?  
+
 * annotator can select a span of text (instead of doing word-for-word alignment), then give a label. The selection and alignment should be easy, because some aligned spans could be long.  
 
 * it's possible to conduct discontinuous alignment.  
