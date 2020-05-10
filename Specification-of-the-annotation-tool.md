@@ -1,4 +1,4 @@
-I've tried to annotate the translation techniques in the French translation. The corpus comes from [here](https://fr.wikisource.org/wiki/Les_Aventures_de_Huck_Finn/Texte_entier), which was published in 1886. There are 34 chapters inside (the English version has 43 chapters). As Ronald said, it's very hard to work on this version, since it's a rewriting/recreation instead of a translation. I've seen that the German translation also has 34 chapters, perhaps it's the same case? 
+I've tried to annotate the translation techniques in the first available French corpus. It comes from [here](https://fr.wikisource.org/wiki/Les_Aventures_de_Huck_Finn/Texte_entier) and was published in 1886. There are 34 chapters inside (the English version has 43 chapters). As Ronald said, it's very hard to work on this version, since it's a rewriting/recreation instead of a translation. I've seen that the German translation also has 34 chapters, perhaps it's the same case? 
 
 Ronald sent us the more recent French version (not in the public domain yet), translated by Bernard Hœpffner. The corpus is transformed from epub to txt. And the first chapter is annotated.  
 
@@ -8,7 +8,7 @@ I used Yawat to work on the annotation. You can check the results on this [websi
 If you want to annotate, you should use **Firefox** (version 67 or before). 
 There is a Yawat tutorial at the end of this [pdf](https://yumingzhai.github.io/files/Annotation_guide_EN_FR.pdf).  
 
-The older French version (1886) has many rewritings, and this could also happen for other languages. Yawat is not a suited tool anymore, since it's designed for conducting word alignment. To simplify the annotation work, I suggest the following list of specifications, which we can regularly update: 
+The older French version (1886) has many rewritings, and this could also happen for other languages. Yawat is not a suited tool anymore since it's designed for conducting word alignment. To simplify the annotation work, I suggest the following list of specifications, which we can regularly update: 
 
 * each annotator has an account to save their annotations. 
 
