@@ -1,6 +1,7 @@
 I've tried to annotate the translation techniques in the first available French corpus. It comes from [here](https://fr.wikisource.org/wiki/Les_Aventures_de_Huck_Finn/Texte_entier) and was published in 1886. There are 34 chapters inside (the English version has 43 chapters). As Ronald said, it's very hard to work on this version, since it's a rewriting/recreation instead of a translation. I've seen that the German translation also has 34 chapters, perhaps it's the same case? 
 
-Ronald sent us the more recent French version (not in the public domain yet), translated by Bernard Hœpffner. The corpus is transformed from epub to txt. And the first chapter is annotated.  
+Ronald sent us the more recent French version (not in the public domain yet), translated by Bernard Hœpffner. 
+I transformed the corpus from epub to txt and annotated the first chapter. 
 
 I've also annotated the first Chinese chapter. The corpus was extracted from a pdf, then transformed into a tagged text. The paragraph counts are very similar to English ones. (translator and year: Rao Jianhua, 1995)
 
